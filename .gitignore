@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Cache files
+cache.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Vercel
+.vercel/
